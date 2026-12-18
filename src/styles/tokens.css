@@ -43,7 +43,7 @@
   --m0-ground: oklch(12% 0.05 264); --m0-a: oklch(46% 0.2 262); --m0-b: oklch(60% 0.12 215); --m0-c: oklch(40% 0.17 295); --m0-accent: oklch(76% 0.14 248); --m0-display: oklch(58% 0.17 262);
   --m1-ground: oklch(8.5% 0.04 285); --m1-a: oklch(38% 0.18 292); --m1-b: oklch(33% 0.14 268); --m1-c: oklch(52% 0.1 228); --m1-accent: oklch(77% 0.12 295); --m1-display: oklch(55% 0.17 292);
   --m2-ground: oklch(14% 0.05 215); --m2-a: oklch(50% 0.12 202); --m2-b: oklch(42% 0.15 245); --m2-c: oklch(64% 0.14 62); --m2-accent: oklch(80% 0.11 195); --m2-display: oklch(60% 0.12 205);
-  --m3-ground: oklch(12% 0.05 258); --m3-a: oklch(46% 0.17 256); --m3-b: oklch(60% 0.13 58); --m3-c: oklch(46% 0.15 18); --m3-accent: oklch(82% 0.12 78); --m3-display: oklch(72% 0.115 72);
+  --m3-ground: oklch(12% 0.05 258); --m3-a: oklch(46% 0.17 256); --m3-b: oklch(60% 0.13 58); --m3-c: oklch(46% 0.15 18); --m3-accent: oklch(86% 0.11 215); --m3-display: oklch(74% 0.105 215);
   --m5-ground: oklch(14% 0.07 276); --m5-a: oklch(46% 0.2 280); --m5-b: oklch(62% 0.17 14); --m5-c: oklch(60% 0.14 236); --m5-accent: oklch(78% 0.13 238); --m5-display: oklch(58% 0.18 272);
   --mf-glacier-a: oklch(58% 0.09 225); --mf-glacier-b: oklch(52% 0.11 208); --mf-glacier-c: oklch(46% 0.11 258); --mf-glacier-accent: oklch(84% 0.08 222); --mf-glacier-display: oklch(70% 0.08 228);
   --mf-abyss-a: oklch(34% 0.11 300); --mf-abyss-b: oklch(30% 0.12 272); --mf-abyss-c: oklch(46% 0.19 335); --mf-abyss-accent: oklch(76% 0.12 310); --mf-abyss-display: oklch(50% 0.14 288);
