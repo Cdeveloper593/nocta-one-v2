@@ -122,10 +122,6 @@ main { position: relative; z-index: var(--z-raised); pointer-events: none; }
 .callouts__lines line { stroke: var(--color-ink-2); stroke-width: 1; }
 .callouts__lines circle { fill: var(--color-ink); }
 
-/* ---- progress spine: where you are on the track */
-.spine { position: fixed; inset: auto 0 0 0; z-index: var(--z-sticky-nav); height: 2px; background: var(--color-rule); }
-.spine i { display: block; height: 100%; background: var(--color-accent); transform-origin: 0 50%; transform: scaleX(var(--progress, 0)); }
-
 /* ---- footer */
 .foot { position: relative; z-index: var(--z-raised); padding: var(--space-2xl) 0 var(--space-3xl); border-top: 1px solid var(--color-rule); background: var(--color-paper); color: var(--color-ink-2); }
 .foot__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1.2fr); gap: var(--gap-columns); max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); align-items: start; }

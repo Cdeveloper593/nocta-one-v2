@@ -115,7 +115,6 @@ async function boot() {
   const railLinks = $$('[data-rail-i]');
   const inkRgb = rgb(token('--color-ink'));
   const posterEl = stage ? null : $('.stage__poster');
-  const spineEl = $('[data-spine]');
   const hoursEl = $('[data-hours]');
 
   function layout() {
@@ -393,7 +392,6 @@ async function boot() {
       if (text !== hoursEl.textContent) hoursEl.textContent = text;
       if (now - hours.start >= COUNT_MS) hours.state = 'done';
     }
-    spineEl.style.setProperty('--progress', clamp(y / Math.max(1, document.documentElement.scrollHeight - vh)).toFixed(4));
 
     if (!ready) {
       ready = true;
